@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Home Concierge",
+    "slug": "home-concierge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "homeconcierge",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FAF8F5",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F1E36"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.homeconcierge.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow Home Concierge to attach property photos to maintenance requests.",
+        "NSCameraUsageDescription": "Allow Home Concierge to capture photos for maintenance requests."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0F1E36"
+      },
+      "package": "com.homeconcierge.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Home Concierge uses your photo library to attach maintenance photos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
